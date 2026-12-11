@@ -39,3 +39,7 @@ Me gusta construir soluciones que innoven y resuelvan problemas reales. Tengo in
 | [CineTruck](https://github.com/BFishyUt3c/CineTruck) | Plataforma web para registrar películas vistas, escribir reseñas y participar en foros de cine, con 5 microservicios (usuarios, películas, foros con chat en tiempo real, orquestador y analítica con AWS Athena) en Docker, desplegada en AWS. Stack: React + Vite, FastAPI, Node.js/Fastify, Spring Boot, PostgreSQL, MySQL y MongoDB. **Curso: Cloud Computing** |
 | [poisonous-toad](https://github.com/bruno-vega-11/poisonous-toad) | Segmentación de un escaneo láser FARO de una planta industrial (1.6 M de puntos) en 15 clases (piso, techo, tuberías, columnas, tanques, personas, etc.), usando DBSCAN y K-means en nueve etapas sobre posición, color y normal; deja solo 3.3 % de puntos sin clasificar. **Curso: Machine Learning** |
 | [Cloud-hackaton](https://github.com/Joaquin-oc/Cloud-hackaton) | JobMatch AI, plataforma de la Hackathon UTEC (Cloud Computing 2026-1): el candidato sube un CSV de ofertas laborales y un LLM (Groq, openai/gpt-oss-20b) analiza de forma asíncrona su compatibilidad con su perfil. **Hackaton 2026-1** |
+
+## ✨ Github Stats 
+
+![Streak stats](./profile/streak.svg)
