@@ -31,8 +31,6 @@ Me gusta construir soluciones que innoven y resuelvan problemas reales. Tengo in
 
 ## 🚀 Proyectos destacados
 
-## 🚀 Proyectos destacados
-
 | Proyecto | De qué trata |
 |---|---|
 | [Compiladores_MiniZig](https://github.com/valeriarios1502/Compiladores_MiniZig) | Compilador en C++ de un mini lenguaje llamado ZIG: análisis léxico y sintáctico, verificación de tipos, optimización peephole y generación de código, con interfaz gráfica en JavaScript para ver cada etapa. **Compiladores** |
